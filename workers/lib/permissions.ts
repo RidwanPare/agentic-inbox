@@ -16,6 +16,9 @@ export const USER_PERMISSIONS: Record<string, string[]> = {
 	"moussa.toe001@gmail.com": [
 		"contact@koora-group.com",
 		"moussa.t@koora-group.com"
+	],
+	"mr.jamai.business@gmail.com": [
+		"dev@koora-group.com"
 	]
 };
 
